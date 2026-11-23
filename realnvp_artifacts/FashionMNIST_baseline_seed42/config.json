@@ -1,0 +1,18 @@
+{
+  "dataset": "FashionMNIST",
+  "name": "baseline",
+  "seed": 42,
+  "width": 64,
+  "blocks": 3,
+  "steps": 4,
+  "scale_bound": 1.5,
+  "alpha": 1e-05,
+  "batch_size": 128,
+  "epochs": 80,
+  "lr": 0.0002,
+  "weight_decay": 1e-06,
+  "patience": 15,
+  "workers": 0,
+  "eval_draws": 1,
+  "test_draws": 5
+}

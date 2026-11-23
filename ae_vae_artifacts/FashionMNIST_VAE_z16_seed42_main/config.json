@@ -1,0 +1,12 @@
+{
+  "dataset": "FashionMNIST",
+  "kind": "VAE",
+  "latent": 16,
+  "seed": 42,
+  "epochs": 20,
+  "batch_size": 256,
+  "lr": 0.001,
+  "patience": 5,
+  "flows": 4,
+  "tag": "main"
+}

@@ -1,0 +1,9 @@
+{
+  "dataset": "MNIST",
+  "name": "wider",
+  "seed": 42,
+  "best_val_bpd": 1.074969099330902,
+  "best_epoch": 65,
+  "parameters": 5781688,
+  "run": "realnvp_artifacts\\MNIST_wider_seed42"
+}

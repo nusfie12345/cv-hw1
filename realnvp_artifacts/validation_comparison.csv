@@ -1,0 +1,3 @@
+dataset,name,seed,best_val_bpd,best_epoch,parameters,sample_outside_fraction,run
+MNIST,baseline,42,1.101338565826416,80,2625720,0.001694036996923387,realnvp_artifacts\MNIST_baseline_seed42
+FashionMNIST,baseline,42,2.8931580492019653,80,2625720,0.0020727040246129036,realnvp_artifacts\FashionMNIST_baseline_seed42

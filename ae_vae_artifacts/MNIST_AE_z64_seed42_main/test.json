@@ -1,0 +1,17 @@
+{
+  "dataset": "MNIST",
+  "kind": "AE",
+  "latent": 64,
+  "seed": 42,
+  "epochs": 15,
+  "batch_size": 256,
+  "lr": 0.001,
+  "patience": 5,
+  "flows": 4,
+  "tag": "main",
+  "objective": 0.004251980287581682,
+  "mse": 0.004251980287581682,
+  "representative_mse": 0.00425198025777936,
+  "K": 32,
+  "best_epoch": 15
+}

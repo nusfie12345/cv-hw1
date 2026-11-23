@@ -1,0 +1,21 @@
+{
+  "dataset": "MNIST",
+  "kind": "VAE",
+  "latent": 16,
+  "seed": 42,
+  "epochs": 20,
+  "batch_size": 256,
+  "lr": 0.001,
+  "patience": 5,
+  "flows": 4,
+  "tag": "main",
+  "best_epoch": 20,
+  "completed_epochs": 20,
+  "parameters": 248577,
+  "seconds": 37.95688438415527,
+  "val_objective": 101.54171640625,
+  "val_recon_nats": 75.8946556640625,
+  "val_kl_nats": 25.64706123046875,
+  "val_mse": 0.03017027449607849,
+  "val_representative_mse": 0.027072804069519042
+}

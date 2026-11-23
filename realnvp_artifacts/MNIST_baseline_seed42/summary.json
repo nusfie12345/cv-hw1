@@ -1,0 +1,10 @@
+{
+  "dataset": "MNIST",
+  "name": "baseline",
+  "seed": 42,
+  "best_val_bpd": 1.101338565826416,
+  "best_epoch": 80,
+  "parameters": 2625720,
+  "sample_outside_fraction": 0.001694036996923387,
+  "run": "realnvp_artifacts\\MNIST_baseline_seed42"
+}

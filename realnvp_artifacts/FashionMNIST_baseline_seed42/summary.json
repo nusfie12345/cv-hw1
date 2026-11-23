@@ -1,0 +1,10 @@
+{
+  "dataset": "FashionMNIST",
+  "name": "baseline",
+  "seed": 42,
+  "best_val_bpd": 2.8931580492019653,
+  "best_epoch": 80,
+  "parameters": 2625720,
+  "sample_outside_fraction": 0.0020727040246129036,
+  "run": "realnvp_artifacts\\FashionMNIST_baseline_seed42"
+}

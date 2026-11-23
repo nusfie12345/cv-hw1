@@ -1,0 +1,16 @@
+{
+  "dataset": "MNIST",
+  "variant": "cGAN-FM",
+  "latent": 64,
+  "width": 32,
+  "epochs": 20,
+  "batch_size": 128,
+  "lr": 0.0002,
+  "fm_weight": 10.0,
+  "seed": 42,
+  "tag": "main",
+  "completed_epochs": 20,
+  "g_parameters": 287649,
+  "d_parameters": 38601,
+  "seconds": 196.74648809432983
+}

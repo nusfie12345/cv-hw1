@@ -1,0 +1,12 @@
+{
+  "dataset": "FashionMNIST",
+  "variant": "cGAN-FM",
+  "latent": 64,
+  "width": 32,
+  "epochs": 20,
+  "batch_size": 128,
+  "lr": 0.0002,
+  "fm_weight": 10.0,
+  "seed": 42,
+  "tag": "main"
+}

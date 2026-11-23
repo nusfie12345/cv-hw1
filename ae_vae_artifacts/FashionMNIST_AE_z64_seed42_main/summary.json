@@ -1,0 +1,19 @@
+{
+  "dataset": "FashionMNIST",
+  "kind": "AE",
+  "latent": 64,
+  "seed": 42,
+  "epochs": 15,
+  "batch_size": 256,
+  "lr": 0.001,
+  "patience": 5,
+  "flows": 4,
+  "tag": "main",
+  "best_epoch": 15,
+  "completed_epochs": 15,
+  "parameters": 327969,
+  "seconds": 21.121227979660034,
+  "val_objective": 0.009089360427856446,
+  "val_mse": 0.009089360427856446,
+  "val_representative_mse": 0.00908936047554016
+}

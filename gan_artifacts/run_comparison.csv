@@ -1,0 +1,9 @@
+dataset,variant,latent,width,epochs,batch_size,lr,fm_weight,seed,tag,completed_epochs,g_parameters,d_parameters,seconds,run
+FashionMNIST,cGAN-FM,64,32,20,128,0.0002,10.0,42,main,20,287649,38601,197.80525636672974,gan_artifacts\FashionMNIST_cGAN-FM_seed42_main
+FashionMNIST,cGAN-Patch,64,32,20,128,0.0002,10.0,42,main,20,287649,36041,98.9436399936676,gan_artifacts\FashionMNIST_cGAN-Patch_seed42_main
+FashionMNIST,cGAN,64,32,20,128,0.0002,10.0,42,main,20,287649,38601,96.75044775009155,gan_artifacts\FashionMNIST_cGAN_seed42_main
+FashionMNIST,GAN,64,32,20,128,0.0002,10.0,42,main,20,237313,36513,89.30757546424866,gan_artifacts\FashionMNIST_GAN_seed42_main
+MNIST,cGAN-FM,64,32,20,128,0.0002,10.0,42,main,20,287649,38601,196.74648809432983,gan_artifacts\MNIST_cGAN-FM_seed42_main
+MNIST,cGAN-Patch,64,32,20,128,0.0002,10.0,42,main,20,287649,36041,96.01248025894165,gan_artifacts\MNIST_cGAN-Patch_seed42_main
+MNIST,cGAN,64,32,20,128,0.0002,10.0,42,main,20,287649,38601,96.46073627471924,gan_artifacts\MNIST_cGAN_seed42_main
+MNIST,GAN,64,32,20,128,0.0002,10.0,42,main,20,237313,36513,88.23601984977722,gan_artifacts\MNIST_GAN_seed42_main

@@ -1,0 +1,21 @@
+{
+  "dataset": "MNIST",
+  "kind": "FVAE",
+  "latent": 16,
+  "seed": 42,
+  "epochs": 20,
+  "batch_size": 256,
+  "lr": 0.001,
+  "patience": 5,
+  "flows": 4,
+  "tag": "main",
+  "objective": 98.56450278320312,
+  "recon_nats": 75.12992591552734,
+  "kl_nats": 23.434576287841796,
+  "mse": 0.02989309757947922,
+  "representative_mse": 0.02707971399128437,
+  "iwae_nll_nats": 94.57121877441406,
+  "iwae_bits_per_binary_pixel": 0.17402733206208215,
+  "K": 32,
+  "best_epoch": 20
+}

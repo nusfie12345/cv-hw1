@@ -1,0 +1,21 @@
+{
+  "dataset": "FashionMNIST",
+  "kind": "FVAE",
+  "latent": 16,
+  "seed": 42,
+  "epochs": 20,
+  "batch_size": 256,
+  "lr": 0.001,
+  "patience": 5,
+  "flows": 4,
+  "tag": "main",
+  "objective": 239.2929187988281,
+  "recon_nats": 222.15227424316407,
+  "kl_nats": 17.140645254516603,
+  "mse": 0.09384988758563996,
+  "representative_mse": 0.09148842766284943,
+  "iwae_nll_nats": 236.63064282226563,
+  "iwae_bits_per_binary_pixel": 0.4354411414822069,
+  "K": 32,
+  "best_epoch": 20
+}
